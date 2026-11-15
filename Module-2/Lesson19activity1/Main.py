@@ -8,4 +8,7 @@ triples = [1,2,3]*3
 print(triples)
 
 Li = [123,456,789,987,654,321]
-print(Li[ : : -1])
+print(Li[ : : -1]) 
+print("For each input given check the code") 
+
+print()                     
