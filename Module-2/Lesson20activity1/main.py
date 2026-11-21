@@ -5,7 +5,6 @@ tuplex = (4,55,688,2,35,757)
 print (tuplex)
 tuplex = tuplex + (9,)
 print (tuplex)
-
 tuple1 = (60,50,700,860,320,20)
 print(tuple1.count(50))
 
@@ -14,4 +13,5 @@ _slice = tuplex[3:5]
 print(_slice)
 
 slice = tuplex[:6]
-print(slice)
+print(slice) 
+watermelon = ('variable')
