@@ -11,5 +11,5 @@ print("common fruits are :",common_fruits)
 
 import array as arr
 fruit_counts = arr.array('i',[3,5,2,4])
-print("Fruit counts array:", fruit_counts)
+print("Fruit counts array:", fruit_counts)       
 
