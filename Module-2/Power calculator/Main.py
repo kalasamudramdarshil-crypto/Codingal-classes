@@ -21,4 +21,7 @@ else:
 print("\nAnswer:", base, "to the power", exponent, "=", final_answer)
 print ("Check the answer by yourself, and improve your calculatuons")  
 
-memoryview =  print("answer") answer
+memoryview =  print(FileExistsError)
+final_answer = result  
+print(" final_answer")     
+ConnectionResetError 
